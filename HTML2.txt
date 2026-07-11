@@ -1,0 +1,415 @@
+<div class="dashboard-window">
+ 
+    <div class="dashboard-header">
+ 
+        <div class="window-buttons">
+            <span class="red"></span>
+            <span class="yellow"></span>
+            <span class="green"></span>
+        </div>
+ 
+        <div class="dashboard-title">
+            AI Workspace
+        </div>
+ 
+    </div>
+ 
+    <div class="dashboard-body">
+ 
+        <aside class="dashboard-sidebar">
+ 
+            <a class="active">Dashboard</a>
+            <a>Analytics</a>
+            <a>AI Studio</a>
+            <a>Campaigns</a>
+            <a>Content Queue</a>
+            <a>Calendar</a>
+            <a>Team</a>
+            <a>Settings</a>
+ 
+        </aside>
+ 
+        <div class="dashboard-content">
+ 
+            <div class="top-cards">
+ 
+                <div class="metric-card">
+ 
+                    <small>Followers</small>
+ 
+                    <h2
+                    class="counter"
+                    data-target="84526">
+ 
+                        0
+ 
+                    </h2>
+ 
+                    <span class="positive">
+ 
+                        +14.8%
+ 
+                    </span>
+ 
+                </div>
+ 
+                <div class="metric-card">
+ 
+                    <small>Monthly Reach</small>
+ 
+                    <h2
+                    class="counter"
+                    data-target="1480000">
+ 
+                        0
+ 
+                    </h2>
+ 
+                    <span class="positive">
+ 
+                        +38%
+ 
+                    </span>
+ 
+                </div>
+ 
+                <div class="metric-card">
+ 
+                    <small>Revenue</small>
+ 
+                    <h2>
+ 
+                        $42,890
+ 
+                    </h2>
+ 
+                    <span class="positive">
+ 
+                        +22%
+ 
+                    </span>
+ 
+                </div>
+ 
+            </div>
+ 
+            <div class="dashboard-grid">
+ 
+                <div class="chart-card large">
+ 
+                    <div class="card-title">
+ 
+                        Growth Analytics
+ 
+                    </div>
+ 
+                    <div class="fake-chart">
+ 
+                        <div class="line-chart">
+ 
+                            <span style="height:35%"></span>
+                            <span style="height:52%"></span>
+                            <span style="height:48%"></span>
+                            <span style="height:63%"></span>
+                            <span style="height:76%"></span>
+                            <span style="height:71%"></span>
+                            <span style="height:91%"></span>
+ 
+                        </div>
+ 
+                    </div>
+ 
+                </div>
+ 
+                <div class="chart-card">
+ 
+                    <div class="card-title">
+ 
+                        AI Generation
+ 
+                    </div>
+ 
+                    <div class="progress-ring">
+ 
+                        <div class="progress-value">
+ 
+                            92%
+ 
+                        </div>
+ 
+                    </div>
+ 
+                    <p>
+ 
+                        Generation quality
+ 
+                    </p>
+ 
+                </div>
+ 
+                <div class="chart-card">
+ 
+                    <div class="card-title">
+ 
+                        Engagement
+ 
+                    </div>
+ 
+                    <ul class="mini-list">
+ 
+                        <li>
+ 
+                            ❤️ Likes
+ 
+                            <strong>18.2K</strong>
+ 
+                        </li>
+ 
+                        <li>
+ 
+                            💬 Comments
+ 
+                            <strong>3.8K</strong>
+ 
+                        </li>
+ 
+                        <li>
+ 
+                            🔁 Shares
+ 
+                            <strong>5.4K</strong>
+ 
+                        </li>
+ 
+                    </ul>
+ 
+                </div>
+ 
+                <div class="chart-card wide">
+ 
+                    <div class="card-title">
+ 
+                        Weekly Content Queue
+ 
+                    </div>
+ 
+                    <div class="queue">
+ 
+                        <div class="queue-item">
+ 
+                            Instagram Post
+ 
+                            <span>Ready</span>
+ 
+                        </div>
+ 
+                        <div class="queue-item">
+ 
+                            TikTok Video
+ 
+                            <span>Rendering</span>
+ 
+                        </div>
+ 
+                        <div class="queue-item">
+ 
+                            YouTube Short
+ 
+                            <span>Scheduled</span>
+ 
+                        </div>
+ 
+                        <div class="queue-item">
+ 
+                            Facebook Campaign
+ 
+                            <span>Queued</span>
+ 
+                        </div>
+ 
+                    </div>
+ 
+                </div>
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</div>
+ 
+<div class="floating-card floating-one">
+ 
+    <span>
+ 
+        ⚡ AI Generated
+ 
+    </span>
+ 
+    <strong>
+ 
+        324 Posts Today
+ 
+    </strong>
+ 
+</div>
+ 
+<div class="floating-card floating-two">
+ 
+    <span>
+ 
+        🚀 Campaign
+ 
+    </span>
+ 
+    <strong>
+ 
+        +241% Reach
+ 
+    </strong>
+ 
+</div>
+ 
+<div class="floating-card floating-three">
+ 
+    <span>
+ 
+        🤖 Automation
+ 
+    </span>
+ 
+    <strong>
+ 
+        Active 24/7
+ 
+    </strong>
+ 
+</div>
+ 
+<div class="floating-card floating-four">
+ 
+    <span>
+ 
+        💎 Premium AI
+ 
+    </span>
+ 
+    <strong>
+ 
+        GPT + Vision
+ 
+    </strong>
+ 
+</div>
+ 
+</div>
+ 
+</div>
+ 
+</section>
+ 
+<section class="statistics">
+ 
+<div class="container">
+ 
+<div class="section-header">
+ 
+<span>
+ 
+Platform Statistics
+ 
+</span>
+ 
+<h2>
+ 
+Trusted By Modern Digital Teams
+ 
+</h2>
+ 
+<p>
+ 
+Thousands of creators and companies use NovaFlow AI to automate
+their marketing workflows every day.
+ 
+</p>
+ 
+</div>
+ 
+<div class="stats-grid">
+ 
+<div class="stat-card">
+ 
+<h3
+class="counter"
+data-target="25000">
+ 
+0
+ 
+</h3>
+ 
+<p>
+ 
+Active Customers
+ 
+</p>
+ 
+</div>
+ 
+<div class="stat-card">
+ 
+<h3
+class="counter"
+data-target="960000">
+ 
+0
+ 
+</h3>
+ 
+<p>
+ 
+AI Content Pieces
+ 
+</p>
+ 
+</div>
+ 
+<div class="stat-card">
+ 
+<h3
+class="counter"
+data-target="170">
+ 
+0
+ 
+</h3>
+ 
+<p>
+ 
+Supported Countries
+ 
+</p>
+ 
+</div>
+ 
+<div class="stat-card">
+ 
+<h3>
+ 
+99.98%
+ 
+</h3>
+ 
+<p>
+ 
+Platform Uptime
+ 
+</p>
+ 
+</div>
+ 
+</div>
+ 
+</div>
+ 
+</section>

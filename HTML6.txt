@@ -1,0 +1,364 @@
+<!-- ===================================================== -->
+<!-- FOOTER -->
+<!-- ===================================================== -->
+ 
+<footer class="footer">
+ 
+    <div class="container">
+ 
+        <div class="footer-grid">
+ 
+            <div class="footer-brand">
+ 
+                <a href="#" class="logo">
+ 
+                    <div class="logo-icon">
+ 
+                        AI
+ 
+                    </div>
+ 
+                    <span>
+ 
+                        NovaFlow
+ 
+                    </span>
+ 
+                </a>
+ 
+                <p>
+ 
+                    Modern AI automation platform for creators,
+                    marketers and businesses.
+ 
+                </p>
+ 
+                <div class="social-links">
+ 
+                    <a href="#">X</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">Discord</a>
+ 
+                </div>
+ 
+            </div>
+ 
+            <div class="footer-column">
+ 
+                <h4>
+ 
+                    Product
+ 
+                </h4>
+ 
+                <a href="#features">Features</a>
+ 
+                <a href="#workflow">Workflow</a>
+ 
+                <a href="#pricing">Pricing</a>
+ 
+                <a href="#faq">FAQ</a>
+ 
+            </div>
+ 
+            <div class="footer-column">
+ 
+                <h4>
+ 
+                    Company
+ 
+                </h4>
+ 
+                <a href="#">About</a>
+ 
+                <a href="#">Blog</a>
+ 
+                <a href="#">Careers</a>
+ 
+                <a href="#">Press</a>
+ 
+            </div>
+ 
+            <div class="footer-column">
+ 
+                <h4>
+ 
+                    Resources
+ 
+                </h4>
+ 
+                <a href="#">Documentation</a>
+ 
+                <a href="#">API</a>
+ 
+                <a href="#">Help Center</a>
+ 
+                <a href="#">Community</a>
+ 
+            </div>
+ 
+            <div class="footer-column">
+ 
+                <h4>
+ 
+                    Legal
+ 
+                </h4>
+ 
+                <a href="#">Privacy Policy</a>
+ 
+                <a href="#">Terms of Service</a>
+ 
+                <a href="#">Cookies</a>
+ 
+                <a href="#">Security</a>
+ 
+            </div>
+ 
+        </div>
+ 
+        <div class="footer-bottom">
+ 
+            <p>
+ 
+                © 2026 NovaFlow AI.
+                All rights reserved.
+ 
+            </p>
+ 
+            <div class="footer-status">
+ 
+                <span class="status-dot"></span>
+ 
+                All Systems Operational
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</footer>
+ 
+<!-- ===================================================== -->
+<!-- BACK TO TOP -->
+<!-- ===================================================== -->
+ 
+<button
+id="backToTop"
+class="back-to-top"
+aria-label="Back To Top">
+ 
+↑
+ 
+</button>
+ 
+<!-- ===================================================== -->
+<!-- TOAST -->
+<!-- ===================================================== -->
+ 
+<div
+id="toast"
+class="toast">
+ 
+<div class="toast-icon">
+ 
+✓
+ 
+</div>
+ 
+<div class="toast-content">
+ 
+<h4>
+ 
+Success
+ 
+</h4>
+ 
+<p>
+ 
+Operation completed successfully.
+ 
+</p>
+ 
+</div>
+ 
+</div>
+ 
+<!-- ===================================================== -->
+<!-- LOGIN MODAL -->
+<!-- ===================================================== -->
+ 
+<div
+id="loginModal"
+class="modal">
+ 
+<div class="modal-overlay"></div>
+ 
+<div class="modal-content">
+ 
+<button
+class="modal-close">
+ 
+&times;
+ 
+</button>
+ 
+<h2>
+ 
+Welcome Back
+ 
+</h2>
+ 
+<p>
+ 
+Sign in to continue.
+ 
+</p>
+ 
+<form class="modal-form">
+ 
+<input
+type="email"
+placeholder="Email">
+ 
+<input
+type="password"
+placeholder="Password">
+ 
+<button
+type="submit"
+class="btn-primary full-width">
+ 
+Login
+ 
+</button>
+ 
+</form>
+ 
+</div>
+ 
+</div>
+ 
+<!-- ===================================================== -->
+<!-- START TRIAL MODAL -->
+<!-- ===================================================== -->
+ 
+<div
+id="trialModal"
+class="modal">
+ 
+<div class="modal-overlay"></div>
+ 
+<div class="modal-content">
+ 
+<button
+class="modal-close">
+ 
+&times;
+ 
+</button>
+ 
+<h2>
+ 
+Start Free Trial
+ 
+</h2>
+ 
+<p>
+ 
+Create your account in less than one minute.
+ 
+</p>
+ 
+<form class="modal-form">
+ 
+<input
+type="text"
+placeholder="Full Name">
+ 
+<input
+type="email"
+placeholder="Email">
+ 
+<input
+type="password"
+placeholder="Password">
+ 
+<button
+type="submit"
+class="btn-primary full-width">
+ 
+Create Account
+ 
+</button>
+ 
+</form>
+ 
+</div>
+ 
+</div>
+ 
+<!-- ===================================================== -->
+<!-- MOBILE MENU -->
+<!-- ===================================================== -->
+ 
+<div
+id="mobileMenu"
+class="mobile-menu">
+ 
+<button
+class="mobile-close">
+ 
+&times;
+ 
+</button>
+ 
+<nav>
+ 
+<a href="#features">
+ 
+Features
+ 
+</a>
+ 
+<a href="#workflow">
+ 
+Workflow
+ 
+</a>
+ 
+<a href="#pricing">
+ 
+Pricing
+ 
+</a>
+ 
+<a href="#faq">
+ 
+FAQ
+ 
+</a>
+ 
+<a href="#contact">
+ 
+Contact
+ 
+</a>
+ 
+</nav>
+ 
+</div>
+ 
+<!-- ===================================================== -->
+<!-- SCRIPT -->
+<!-- ===================================================== -->
+ 
+<script src="script.js"></script>
+ 
+</main>
+ 
+</body>
+ 
+</html>

@@ -1,0 +1,351 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+ 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<title>NovaFlow AI | Automate Your Content Creation</title>
+ 
+<meta name="description"
+content="NovaFlow AI is a modern AI automation platform helping creators and businesses generate content, schedule posts, analyze growth and automate workflows.">
+ 
+<meta name="keywords"
+content="AI, Artificial Intelligence, SaaS, Automation, Content AI, Dashboard, Analytics">
+ 
+<meta name="author" content="NovaFlow AI">
+ 
+<meta name="robots" content="index,follow">
+ 
+<meta name="theme-color" content="#0B1020">
+ 
+<link rel="canonical" href="https://example.com/">
+ 
+<!-- Open Graph -->
+ 
+<meta property="og:type" content="website">
+<meta property="og:title" content="NovaFlow AI">
+<meta property="og:description"
+content="Next Generation AI Automation Platform">
+<meta property="og:image"
+content="assets/images/cover.jpg">
+<meta property="og:url"
+content="https://example.com">
+ 
+<!-- Twitter -->
+ 
+<meta name="twitter:card"
+content="summary_large_image">
+ 
+<meta name="twitter:title"
+content="NovaFlow AI">
+ 
+<meta name="twitter:description"
+content="Modern AI SaaS Platform">
+ 
+<meta name="twitter:image"
+content="assets/images/cover.jpg">
+ 
+<!-- Fonts -->
+ 
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+ 
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+ 
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+rel="stylesheet">
+ 
+<link rel="stylesheet" href="style.css">
+ 
+<!-- Schema -->
+ 
+<script type="application/ld+json">
+ 
+{
+ "@context":"https://schema.org",
+ "@type":"SoftwareApplication",
+ "name":"NovaFlow AI",
+ "applicationCategory":"BusinessApplication",
+ "operatingSystem":"Web",
+ "description":"AI Automation Platform",
+ "offers":{
+ "@type":"Offer",
+ "price":"29",
+ "priceCurrency":"USD"
+ }
+}
+ 
+</script>
+ 
+</head>
+ 
+<body>
+ 
+<div class="page-loader">
+ 
+<div class="loader-logo">
+ 
+NovaFlow AI
+ 
+</div>
+ 
+<div class="loader-bar">
+ 
+<span></span>
+ 
+</div>
+ 
+</div>
+ 
+<div class="background">
+ 
+<div class="gradient gradient-1"></div>
+ 
+<div class="gradient gradient-2"></div>
+ 
+<div class="gradient gradient-3"></div>
+ 
+<div class="grid"></div>
+ 
+<div class="noise"></div>
+ 
+<div class="floating-circle circle-1"></div>
+ 
+<div class="floating-circle circle-2"></div>
+ 
+<div class="floating-circle circle-3"></div>
+ 
+<div class="floating-circle circle-4"></div>
+ 
+</div>
+ 
+<header>
+ 
+<div class="container">
+ 
+<nav class="navbar">
+ 
+<a href="#" class="logo">
+ 
+<div class="logo-icon">
+ 
+AI
+ 
+</div>
+ 
+<span>NovaFlow</span>
+ 
+</a>
+ 
+<ul class="nav-links">
+ 
+<li><a href="#features">Features</a></li>
+ 
+<li><a href="#workflow">Workflow</a></li>
+ 
+<li><a href="#pricing">Pricing</a></li>
+ 
+<li><a href="#faq">FAQ</a></li>
+ 
+<li><a href="#contact">Contact</a></li>
+ 
+</ul>
+ 
+<div class="nav-actions">
+ 
+<button class="theme-toggle">
+ 
+🌙
+ 
+</button>
+ 
+<a href="#" class="btn-secondary">
+ 
+Login
+ 
+</a>
+ 
+<a href="#" class="btn-primary">
+ 
+Start Free
+ 
+</a>
+ 
+<button class="mobile-toggle">
+ 
+<span></span>
+ 
+<span></span>
+ 
+<span></span>
+ 
+</button>
+ 
+</div>
+ 
+</nav>
+ 
+</div>
+ 
+</header>
+ 
+<main>
+ 
+<section class="hero">
+ 
+<div class="container">
+ 
+<div class="hero-grid">
+ 
+<div class="hero-content">
+ 
+<div class="hero-badge">
+ 
+✨ AI Powered Automation Platform
+ 
+</div>
+ 
+<h1>
+ 
+Scale Your Content
+ 
+<span>With Intelligent AI</span>
+ 
+</h1>
+ 
+<p>
+ 
+Generate articles, social media posts, marketing campaigns,
+analytics reports and complete publishing workflows from one
+beautiful AI dashboard.
+ 
+</p>
+ 
+<div class="hero-buttons">
+ 
+<a href="#pricing"
+class="btn-primary btn-lg">
+ 
+Start Free Trial
+ 
+</a>
+ 
+<a href="#demo"
+class="btn-outline btn-lg">
+ 
+Watch Demo
+ 
+</a>
+ 
+</div>
+ 
+<div class="hero-benefits">
+ 
+<div class="benefit">
+ 
+<div class="check">
+ 
+✓
+ 
+</div>
+ 
+<span>No Coding Required</span>
+ 
+</div>
+ 
+<div class="benefit">
+ 
+<div class="check">
+ 
+✓
+ 
+</div>
+ 
+<span>Unlimited AI Projects</span>
+ 
+</div>
+ 
+<div class="benefit">
+ 
+<div class="check">
+ 
+✓
+ 
+</div>
+ 
+<span>Enterprise Security</span>
+ 
+</div>
+ 
+<div class="benefit">
+ 
+<div class="check">
+ 
+✓
+ 
+</div>
+ 
+<span>Lightning Fast Generation</span>
+ 
+</div>
+ 
+</div>
+ 
+<div class="hero-users">
+ 
+<div class="avatars">
+ 
+<div class="avatar">A</div>
+ 
+<div class="avatar">L</div>
+ 
+<div class="avatar">M</div>
+ 
+<div class="avatar">S</div>
+ 
+</div>
+ 
+<div class="users-text">
+ 
+Trusted by 25,000+ creators worldwide
+ 
+</div>
+ 
+</div>
+ 
+</div>
+ 
+<div class="hero-dashboard">
+ 
+<!-- Dashboard будет полностью построен
+HTML/CSS в следующей части -->
+ 
+<div class="dashboard-placeholder">
+ 
+<h3>Live AI Dashboard</h3>
+ 
+<p>
+ 
+Analytics, Charts, AI Generation,
+Revenue, Calendar,
+Content Queue,
+Growth Metrics,
+Engagement Tracking
+будут размещены здесь.
+ 
+</p>
+ 
+</div>
+ 
+</div>
+ 
+</div>
+ 
+</div>
+ 
+</section>

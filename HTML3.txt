@@ -1,0 +1,411 @@
+<!-- ========================= -->
+<!-- FEATURES -->
+<!-- ========================= -->
+ 
+<section id="features" class="features">
+ 
+    <div class="container">
+ 
+        <div class="section-header">
+ 
+            <span class="section-tag">
+                Powerful Features
+            </span>
+ 
+            <h2>
+                Everything You Need To Build An AI Powered Workflow
+            </h2>
+ 
+            <p>
+                NovaFlow AI combines automation, analytics and intelligent
+                content generation into one fast, beautiful workspace.
+            </p>
+ 
+        </div>
+ 
+        <div class="features-grid">
+ 
+            <article class="feature-card">
+ 
+                <div class="feature-icon">🤖</div>
+ 
+                <h3>AI Content Studio</h3>
+ 
+                <p>
+                    Generate blog articles, captions, emails,
+                    product descriptions and social posts in seconds.
+                </p>
+ 
+            </article>
+ 
+            <article class="feature-card">
+ 
+                <div class="feature-icon">📊</div>
+ 
+                <h3>Real-Time Analytics</h3>
+ 
+                <p>
+                    Monitor growth, engagement and campaign
+                    performance using live dashboards.
+                </p>
+ 
+            </article>
+ 
+            <article class="feature-card">
+ 
+                <div class="feature-icon">🚀</div>
+ 
+                <h3>Auto Publishing</h3>
+ 
+                <p>
+                    Schedule content across multiple platforms
+                    with one click.
+                </p>
+ 
+            </article>
+ 
+            <article class="feature-card">
+ 
+                <div class="feature-icon">📅</div>
+ 
+                <h3>Smart Calendar</h3>
+ 
+                <p>
+                    Organize campaigns using an intelligent
+                    publishing calendar.
+                </p>
+ 
+            </article>
+ 
+            <article class="feature-card">
+ 
+                <div class="feature-icon">🔒</div>
+ 
+                <h3>Enterprise Security</h3>
+ 
+                <p>
+                    End-to-end encryption, secure cloud storage
+                    and role-based permissions.
+                </p>
+ 
+            </article>
+ 
+            <article class="feature-card">
+ 
+                <div class="feature-icon">⚡</div>
+ 
+                <h3>Lightning Performance</h3>
+ 
+                <p>
+                    Optimized infrastructure delivers
+                    instant AI responses worldwide.
+                </p>
+ 
+            </article>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+<!-- ========================= -->
+<!-- BENEFITS -->
+<!-- ========================= -->
+ 
+<section class="benefits">
+ 
+    <div class="container">
+ 
+        <div class="benefits-grid">
+ 
+            <div class="benefits-content">
+ 
+                <span class="section-tag">
+                    Why Choose NovaFlow
+                </span>
+ 
+                <h2>
+ 
+                    Save Hours Every Week With Intelligent Automation
+ 
+                </h2>
+ 
+                <p>
+ 
+                    Replace repetitive tasks with AI-powered workflows,
+                    allowing your team to focus on creativity and growth.
+ 
+                </p>
+ 
+                <div class="benefit-list">
+ 
+                    <div class="benefit-item">
+ 
+                        <div class="benefit-check">✓</div>
+ 
+                        <div>
+ 
+                            <h4>One Unified Dashboard</h4>
+ 
+                            <p>
+                                Manage analytics, publishing,
+                                campaigns and AI generation
+                                from a single workspace.
+                            </p>
+ 
+                        </div>
+ 
+                    </div>
+ 
+                    <div class="benefit-item">
+ 
+                        <div class="benefit-check">✓</div>
+ 
+                        <div>
+ 
+                            <h4>Automation First</h4>
+ 
+                            <p>
+                                Create workflows that publish,
+                                analyze and optimize automatically.
+                            </p>
+ 
+                        </div>
+ 
+                    </div>
+ 
+                    <div class="benefit-item">
+ 
+                        <div class="benefit-check">✓</div>
+ 
+                        <div>
+ 
+                            <h4>Scale Without Limits</h4>
+ 
+                            <p>
+                                Grow from solo creator to
+                                enterprise team with ease.
+                            </p>
+ 
+                        </div>
+ 
+                    </div>
+ 
+                </div>
+ 
+            </div>
+ 
+            <div class="benefits-panel">
+ 
+                <div class="glass-panel">
+ 
+                    <div class="panel-header">
+ 
+                        <span>Today's Activity</span>
+ 
+                    </div>
+ 
+                    <div class="activity-list">
+ 
+                        <div class="activity-row">
+ 
+                            <span>AI Blog Generated</span>
+ 
+                            <strong>Completed</strong>
+ 
+                        </div>
+ 
+                        <div class="activity-row">
+ 
+                            <span>Instagram Campaign</span>
+ 
+                            <strong>Scheduled</strong>
+ 
+                        </div>
+ 
+                        <div class="activity-row">
+ 
+                            <span>SEO Audit</span>
+ 
+                            <strong>Running</strong>
+ 
+                        </div>
+ 
+                        <div class="activity-row">
+ 
+                            <span>Email Sequence</span>
+ 
+                            <strong>Completed</strong>
+ 
+                        </div>
+ 
+                        <div class="activity-row">
+ 
+                            <span>Performance Report</span>
+ 
+                            <strong>Ready</strong>
+ 
+                        </div>
+ 
+                    </div>
+ 
+                </div>
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+<!-- ========================= -->
+<!-- AI WORKFLOW -->
+<!-- ========================= -->
+ 
+<section id="workflow" class="workflow">
+ 
+    <div class="container">
+ 
+        <div class="section-header">
+ 
+            <span class="section-tag">
+ 
+                AI Workflow
+ 
+            </span>
+ 
+            <h2>
+ 
+                From Idea To Published Content In Minutes
+ 
+            </h2>
+ 
+            <p>
+ 
+                A streamlined workflow designed to eliminate manual work.
+ 
+            </p>
+ 
+        </div>
+ 
+        <div class="workflow-grid">
+ 
+            <div class="workflow-step">
+ 
+                <div class="step-number">
+ 
+                    01
+ 
+                </div>
+ 
+                <h3>
+ 
+                    Describe Your Goal
+ 
+                </h3>
+ 
+                <p>
+ 
+                    Tell the AI what you want to create
+                    using natural language.
+ 
+                </p>
+ 
+            </div>
+ 
+            <div class="workflow-arrow">
+ 
+                →
+ 
+            </div>
+ 
+            <div class="workflow-step">
+ 
+                <div class="step-number">
+ 
+                    02
+ 
+                </div>
+ 
+                <h3>
+ 
+                    AI Generates Content
+ 
+                </h3>
+ 
+                <p>
+ 
+                    Articles, captions, images,
+                    emails and marketing assets
+                    are created instantly.
+ 
+                </p>
+ 
+            </div>
+ 
+            <div class="workflow-arrow">
+ 
+                →
+ 
+            </div>
+ 
+            <div class="workflow-step">
+ 
+                <div class="step-number">
+ 
+                    03
+ 
+                </div>
+ 
+                <h3>
+ 
+                    Review & Edit
+ 
+                </h3>
+ 
+                <p>
+ 
+                    Make adjustments using the
+                    integrated editor and preview.
+ 
+                </p>
+ 
+            </div>
+ 
+            <div class="workflow-arrow">
+ 
+                →
+ 
+            </div>
+ 
+            <div class="workflow-step">
+ 
+                <div class="step-number">
+ 
+                    04
+ 
+                </div>
+ 
+                <h3>
+ 
+                    Publish Everywhere
+ 
+                </h3>
+ 
+                <p>
+ 
+                    Schedule or publish across
+                    your connected platforms
+                    with one click.
+ 
+                </p>
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>

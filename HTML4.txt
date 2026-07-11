@@ -1,0 +1,426 @@
+<!-- ===================================================== -->
+<!-- PRICING -->
+<!-- ===================================================== -->
+ 
+<section id="pricing" class="pricing">
+ 
+    <div class="container">
+ 
+        <div class="section-header">
+ 
+            <span class="section-tag">
+ 
+                Pricing
+ 
+            </span>
+ 
+            <h2>
+ 
+                Simple Pricing For Every Creator
+ 
+            </h2>
+ 
+            <p>
+ 
+                Choose a plan that grows with your business.
+                Upgrade anytime without hidden fees.
+ 
+            </p>
+ 
+        </div>
+ 
+        <div class="pricing-switch">
+ 
+            <span>Monthly</span>
+ 
+            <label class="switch">
+ 
+                <input type="checkbox" id="pricingSwitch">
+ 
+                <span class="slider"></span>
+ 
+            </label>
+ 
+            <span>
+ 
+                Yearly
+ 
+                <strong class="discount">
+ 
+                    Save 20%
+ 
+                </strong>
+ 
+            </span>
+ 
+        </div>
+ 
+        <div class="pricing-grid">
+ 
+            <!-- Starter -->
+ 
+            <div class="pricing-card">
+ 
+                <div class="plan-badge">
+ 
+                    Starter
+ 
+                </div>
+ 
+                <h3>
+ 
+                    Free
+ 
+                </h3>
+ 
+                <div class="price">
+ 
+                    <span class="currency">$</span>
+ 
+                    <span class="amount">0</span>
+ 
+                    <span class="period">/month</span>
+ 
+                </div>
+ 
+                <ul>
+ 
+                    <li>✓ 30 AI generations</li>
+ 
+                    <li>✓ Dashboard</li>
+ 
+                    <li>✓ Analytics</li>
+ 
+                    <li>✓ Community Support</li>
+ 
+                    <li>✓ Basic Templates</li>
+ 
+                </ul>
+ 
+                <a href="#" class="btn-outline">
+ 
+                    Start Free
+ 
+                </a>
+ 
+            </div>
+ 
+            <!-- Pro -->
+ 
+            <div class="pricing-card featured">
+ 
+                <div class="popular">
+ 
+                    MOST POPULAR
+ 
+                </div>
+ 
+                <div class="plan-badge">
+ 
+                    Professional
+ 
+                </div>
+ 
+                <h3>
+ 
+                    Pro
+ 
+                </h3>
+ 
+                <div class="price">
+ 
+                    <span class="currency">$</span>
+ 
+                    <span class="amount monthly-price">
+ 
+                        29
+ 
+                    </span>
+ 
+                    <span class="amount yearly-price">
+ 
+                        23
+ 
+                    </span>
+ 
+                    <span class="period">
+ 
+                        /month
+ 
+                    </span>
+ 
+                </div>
+ 
+                <ul>
+ 
+                    <li>✓ Unlimited AI Content</li>
+ 
+                    <li>✓ AI Automation</li>
+ 
+                    <li>✓ Smart Calendar</li>
+ 
+                    <li>✓ Team Workspace</li>
+ 
+                    <li>✓ API Access</li>
+ 
+                    <li>✓ Priority Support</li>
+ 
+                    <li>✓ Custom Templates</li>
+ 
+                </ul>
+ 
+                <a href="#" class="btn-primary">
+ 
+                    Start Pro Trial
+ 
+                </a>
+ 
+            </div>
+ 
+            <!-- Enterprise -->
+ 
+            <div class="pricing-card">
+ 
+                <div class="plan-badge">
+ 
+                    Enterprise
+ 
+                </div>
+ 
+                <h3>
+ 
+                    Custom
+ 
+                </h3>
+ 
+                <div class="price">
+ 
+                    Contact Us
+ 
+                </div>
+ 
+                <ul>
+ 
+                    <li>✓ Unlimited Everything</li>
+ 
+                    <li>✓ Dedicated Infrastructure</li>
+ 
+                    <li>✓ SSO Authentication</li>
+ 
+                    <li>✓ Advanced Security</li>
+ 
+                    <li>✓ SLA</li>
+ 
+                    <li>✓ Dedicated Manager</li>
+ 
+                    <li>✓ Custom Integrations</li>
+ 
+                </ul>
+ 
+                <a href="#contact" class="btn-outline">
+ 
+                    Contact Sales
+ 
+                </a>
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+<!-- ===================================================== -->
+<!-- TESTIMONIALS -->
+<!-- ===================================================== -->
+ 
+<section class="testimonials">
+ 
+    <div class="container">
+ 
+        <div class="section-header">
+ 
+            <span class="section-tag">
+ 
+                Testimonials
+ 
+            </span>
+ 
+            <h2>
+ 
+                Trusted By Teams Around The World
+ 
+            </h2>
+ 
+            <p>
+ 
+                Thousands of professionals rely on NovaFlow AI
+                to streamline their marketing and content workflows.
+ 
+            </p>
+ 
+        </div>
+ 
+        <div class="testimonial-grid">
+ 
+            <article class="testimonial-card">
+ 
+                <div class="stars">
+ 
+                    ★★★★★
+ 
+                </div>
+ 
+                <p>
+ 
+                    "NovaFlow AI completely transformed our
+                    content production process. We publish
+                    three times more content with the same team."
+ 
+                </p>
+ 
+                <div class="author">
+ 
+                    <div class="avatar">
+ 
+                        A
+ 
+                    </div>
+ 
+                    <div>
+ 
+                        <strong>
+ 
+                            Alex Morgan
+ 
+                        </strong>
+ 
+                        <span>
+ 
+                            Marketing Director
+ 
+                        </span>
+ 
+                    </div>
+ 
+                </div>
+ 
+            </article>
+ 
+            <article class="testimonial-card">
+ 
+                <div class="stars">
+ 
+                    ★★★★★
+ 
+                </div>
+ 
+                <p>
+ 
+                    "The automation features save us hours every
+                    week. Analytics are clear, fast and actually
+                    useful for decision making."
+ 
+                </p>
+ 
+                <div class="author">
+ 
+                    <div class="avatar">
+ 
+                        E
+ 
+                    </div>
+ 
+                    <div>
+ 
+                        <strong>
+ 
+                            Emma Wilson
+ 
+                        </strong>
+ 
+                        <span>
+ 
+                            Founder
+ 
+                        </span>
+ 
+                    </div>
+ 
+                </div>
+ 
+            </article>
+ 
+            <article class="testimonial-card">
+ 
+                <div class="stars">
+ 
+                    ★★★★★
+ 
+                </div>
+ 
+                <p>
+ 
+                    "Beautiful interface, excellent AI quality
+                    and one of the fastest SaaS platforms
+                    we've ever implemented."
+ 
+                </p>
+ 
+                <div class="author">
+ 
+                    <div class="avatar">
+ 
+                        J
+ 
+                    </div>
+ 
+                    <div>
+ 
+                        <strong>
+ 
+                            James Carter
+ 
+                        </strong>
+ 
+                        <span>
+ 
+                            Product Manager
+ 
+                        </span>
+ 
+                    </div>
+ 
+                </div>
+ 
+            </article>
+ 
+        </div>
+ 
+        <div class="company-strip">
+ 
+            <span>Trusted by innovative teams worldwide</span>
+ 
+            <div class="company-logos">
+ 
+                <div>PIXELLAB</div>
+ 
+                <div>VERTEX</div>
+ 
+                <div>NEXORA</div>
+ 
+                <div>SKYLINE</div>
+ 
+                <div>FLOWSTACK</div>
+ 
+                <div>INFINITY AI</div>
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+
